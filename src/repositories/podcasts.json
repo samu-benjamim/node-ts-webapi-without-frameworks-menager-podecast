@@ -1,0 +1,161 @@
+[
+    { "podcastName": "flow",
+     "eposodio": "CBUM - Flow #319",
+     "videoId": "pQSuQmUfS30",
+     "categories": [
+        "saúde",
+    "bodybuilder"
+    ] },
+
+    { "podcastName": "flow",
+     "eposodio": "BAIANO LOL - Flow #320",
+     "videoId": "B6HTNXEkxqY",
+     "categories": [
+        "gamer",
+    "streamer"
+    ] },
+
+    { "podcastName": "podpah",
+     "eposodio": "CCC LOL - Podpah #320",
+     "videoId": "CCCTNXEkxqY",
+     "categories": [
+        "gamer",
+    "streamer"
+    ] },
+
+    { "podcastName": "podpah",
+     "eposodio": "CCC dasdasd - Podpah #321",
+     "videoId": "CCCTNXdasdaEkxqY",
+     "categories": [
+        "gamer",
+    "streamer"
+    ] },
+
+    { "podcastName": "flow",
+     "eposodio": "Fitness Talk - Flow #321",
+     "videoId": "F1T2U3V4X5",
+     "categories": [
+        "saúde",
+    "nutrição"
+    ] },
+
+    { "podcastName": "flow",
+     "eposodio": "Tech & Games - Flow #322",
+     "videoId": "T6G7H8I9J0",
+     "categories": [
+        "gamer",
+    "tecnologia"
+    ] },
+
+    { "podcastName": "podpah",
+     "eposodio": "Música e Cultura - Podpah #322",
+     "videoId": "M1N2O3P4Q5",
+     "categories": [
+        "música",
+    "cultura"
+    ] },
+
+    { "podcastName": "podpah",
+     "eposodio": "Esportes & Humor - Podpah #323",
+     "videoId": "E6F7G8H9I0",
+     "categories": [
+        "esporte",
+    "humor"
+    ] },
+
+    { "podcastName": "flow",
+     "eposodio": "Saúde Mental - Flow #323",
+     "videoId": "S1T2U3V4W5",
+     "categories": [
+        "saúde",
+    "psicologia"
+    ] },
+
+    { "podcastName": "flow",
+     "eposodio": "Games & Streamers - Flow #324",
+     "videoId": "G6H7I8J9K0",
+     "categories": [
+        "gamer",
+    "streamer"
+    ] },
+
+    { "podcastName": "podpah",
+     "eposodio": "Cinema Talk - Podpah #324",
+     "videoId": "C1D2E3F4G5",
+     "categories": [
+        "cinema",
+    "cultura"
+    ] },
+
+    { "podcastName": "podpah",
+     "eposodio": "Humor e Curiosidades - Podpah #325",
+     "videoId": "H6I7J8K9L0",
+     "categories": [
+        "humor",
+    "curiosidades"
+    ] },
+
+    { "podcastName": "flow",
+     "eposodio": "Bodybuilding Secrets - Flow #325",
+     "videoId": "B1C2D3E4F5",
+     "categories": [
+        "saúde",
+    "bodybuilder"
+    ] },
+
+    { "podcastName": "flow",
+     "eposodio": "Streamer Talk - Flow #326",
+     "videoId": "S6T7U8V9W0",
+     "categories": [
+        "gamer",
+    "streamer"
+    ] },
+
+    { "podcastName": "podpah",
+     "eposodio": "Cultura Nerd - Podpah #326",
+     "videoId": "N1O2P3Q4R5",
+     "categories": [
+        "nerd",
+    "cultura"
+    ] },
+
+    { "podcastName": "podpah",
+     "eposodio": "Música Brasileira - Podpah #327",
+     "videoId": "M6N7O8P9Q0",
+     "categories": [
+        "música",
+    "cultura"
+    ] },
+
+    { "podcastName": "flow",
+     "eposodio": "Fitness Challenge - Flow #327",
+     "videoId": "F1G2H3I4J5",
+     "categories": [
+        "saúde",
+    "nutrição"
+    ] },
+
+    { "podcastName": "flow",
+     "eposodio": "Esportes e Games - Flow #328",
+     "videoId": "E6F7G8H9I0",
+     "categories": [
+        "esporte",
+    "gamer"
+    ] },
+
+    { "podcastName": "podpah",
+     "eposodio": "Comédia e Humor - Podpah #328",
+     "videoId": "C1D2E3F4G6",
+     "categories": [
+        "humor",
+    "comédia"
+    ] },
+
+    { "podcastName": "podpah",
+     "eposodio": "Tecnologia e Startups - Podpah #329",
+     "videoId": "T6U7V8W9X0",
+     "categories": [
+        "tecnologia",
+    "startups"
+    ] }
+]
